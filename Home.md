@@ -22,9 +22,9 @@ To install this revision:
    * `%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis/CALiveAPICreator/jetty.repository/teamspaces/default/apis/conf-management/UserFiles`
 * In the %lac-install%/CALiveAPICreator folder, replace the Derby database directories:
    * Rename the ConfOffer and ConfManagement folders (e.g., add a Z)
-   * Copy the ConfManagement from the UserFiles...
+   * Copy the ConfOffer and ConfManagement folders from UserFiles/databases
 * Restart LAC
-* Import the conf-offer project from OtherFiles
+* Use LAC to Import the conf-offer project from OtherFiles
 
 The resultant %lac-install% folder should look like this:
 
