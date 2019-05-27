@@ -19,6 +19,4 @@ To install:
 
 The Learning Center doc, of course, will be out of date. The zip contains an updated image
 
-![](https://drive.google.com/file/d/1js2nRRpgp0fQcn-TvCvIXC0u-EmU_Bsj/view?usp=sharing)
-
-![](https://drive.google.com/drive/folders/1jrjJ0Kqe3uZ3YFP2ef2mWv4V6plcF4Ye)
+![](https://github.com/valhuber/conf-management/blob/master/UserFiles/images/Installing%20conf-mgmt.png)
