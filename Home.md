@@ -24,7 +24,7 @@ To install this revision:
    * Rename the ConfOffer and ConfManagement folders (e.g., add a Z)
    * Copy the ConfOffer and ConfManagement folders from UserFiles/databases
 * Restart LAC
-* Use LAC to Import the conf-offer project from OtherFiles
+* Use LAC to Import the conf-offer project from UserFiles
 
 The resultant %lac-install% folder should look like this:
 
