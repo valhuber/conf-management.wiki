@@ -16,16 +16,14 @@ To install this revision:
    * use the API Properties > Details URL Fragment screen
    * e.g., just add a Z
 * Stop LAC
-* In the /CALiveAPICreator %lac-install% folder:
-   * Rename ConfManagement folder (e.g., add a Z)
-   * Copy the ConfManagement from the zip
-* Add this project using git clone
-   * cd
-* Restart LAC
-* Import the 2 json projects
+* Add the conf-management project using git clone:
    * `cd /%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
-   * `git clone https://github.com/valhuber/conf-offer.git`
-   * as for the initial LAC install, you must activate and restart the Connections
+   * `git clone https://github.com/valhuber/conf-management.git`
+* In the /%lac-install%/CALiveAPICreator folder:
+   * Rename ConfOffer ConfManagement folders (e.g., add a Z)
+   * Copy the ConfManagement from the OtherFiles...
+* Restart LAC
+* Import the conf-offer project from OtherFiles...
 
 The Learning Center doc, of course, will be out of date. The zip contains an updated image
 
