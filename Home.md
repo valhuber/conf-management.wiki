@@ -6,15 +6,19 @@ This is a revised version of Conf-Offer and Conf-Management
 ## Install
 To install:
 
-* Stop LAC
-* In the /CALiveAPICreator folder:
-   * Rename ConfManagement folder (e.g., add a Z)
-   * Copy the ConfManagement from the zip
-* Restart LAC
 * Rename the existing Conference Offers / Conference Management APIs
    * use the API Properties > Details URL Fragment screen
-   * again, just add a Z
+   * e.g., just add a Z
+* Stop LAC
+* In the /CALiveAPICreator %lac-install% folder:
+   * Rename ConfManagement folder (e.g., add a Z)
+   * Copy the ConfManagement from the zip
+* Add this project using git clone
+   * cd
+* Restart LAC
 * Import the 2 json projects
+`cd /%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
+`git clone https://github.com/valhuber/conf-offer.git`
    * as for the initial LAC install, you must activate and restart the Connections
 
 The Learning Center doc, of course, will be out of date. The zip contains an updated image
