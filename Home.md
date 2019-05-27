@@ -12,7 +12,7 @@ This presumes you are running the [LAC 5.2 Single-User Demonstration Package](ht
 
 To install this revision:
 
-* Rename the existing Conference Offers / Conference Management APIs
+* Use LAC to rename the existing Conference Offers / Conference Management APIs
    * use the API Properties > Details URL Fragment screen
    * e.g., just add a Z
 * Stop LAC
@@ -27,6 +27,6 @@ To install this revision:
 * Restart LAC
 * Import the conf-offer project from OtherFiles
 
-The Learning Center doc, of course, will be out of date. The zip contains an updated image
+The resultant %lac-install% folder should look like this:
 
 ![](https://github.com/valhuber/conf-management/blob/master/UserFiles/images/Installing%20conf-mgmt.png)
