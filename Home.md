@@ -17,8 +17,8 @@ To install:
    * cd
 * Restart LAC
 * Import the 2 json projects
-`cd /%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
-`git clone https://github.com/valhuber/conf-offer.git`
+   * `cd /%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
+   * `git clone https://github.com/valhuber/conf-offer.git`
    * as for the initial LAC install, you must activate and restart the Connections
 
 The Learning Center doc, of course, will be out of date. The zip contains an updated image
