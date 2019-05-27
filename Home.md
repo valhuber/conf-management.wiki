@@ -4,6 +4,8 @@ This is a revised version of Conf-Offer and Conf-Management
 * It illustrates an approach to integration, including services for scalable support to address high volumes of in-coming APIs or messages
 
 ## Install
+This presumes you are running the [LAC 5.2 Single-User Demonstration Package](https://docops.ca.com/ca-live-api-creator/5-2/en/installing-and-upgrading/install-the-single-user-demonstration-package)
+
 To install:
 
 * Rename the existing Conference Offers / Conference Management APIs
