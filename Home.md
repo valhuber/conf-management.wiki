@@ -1,16 +1,16 @@
 ## About
-This is a revised version of Conf-Offer and Conf-Management
-* It provides examples of advanced concepts such as timers, request events, etc.
-* It illustrates an approach to integration, including services for scalable support to address high volumes of in-coming APIs or messages
+This is a revised version of Conf-Offer and Conf-Management, pre-installed in LAC.  This revision:
+1. Provides examples of advanced concepts such as timers, request events, etc.
+1. Illustrates an approach to integration, including services for scalable support to address high volumes of in-coming APIs or messages
 
 Conf-Offer and Conf-Management are described:
 * In the [docs](https://docops.ca.com/ca-live-api-creator/5-2/en/tutorials-and-samples/conference-offers-and-management-api-samples), and
-* Within the product on the Learning Center > Example. 
+* Within the product on the **Learning Center > Example** page
 
 ## Install
-This presumes you are running the [LAC 5.2 Single-User Demonstration Package](https://docops.ca.com/ca-live-api-creator/5-2/en/installing-and-upgrading/install-the-single-user-demonstration-package)
+This presumes you are running the [LAC 5.2 Single-User Demonstration Package](https://docops.ca.com/ca-live-api-creator/5-2/en/installing-and-upgrading/install-the-single-user-demonstration-package).
 
-To install:
+To install this revision:
 
 * Rename the existing Conference Offers / Conference Management APIs
    * use the API Properties > Details URL Fragment screen
