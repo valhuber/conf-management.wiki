@@ -13,10 +13,9 @@ This presumes you are running the [LAC 5.2 Single-User Demonstration Package](ht
 To install this revision:
 
 * Use LAC to rename the existing Conference Offers / Conference Management APIs
-   * use the API Properties > Details URL Fragment screen
-   * e.g., just add a Z
+   * use the API Properties > Details URL Fragment screen (e.g., just add a Z)
 * Stop LAC
-* Add the conf-management project using git clone:
+* Obtain the conf-management project using git clone:
    * `cd %lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
    * `git clone https://github.com/valhuber/conf-management.git`
 * Locate the **UserFiles** folder, within the cloned project, e.g.:
