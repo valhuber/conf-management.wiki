@@ -14,8 +14,9 @@ To install:
 * Rename the existing Conference Offers / Conference Management APIs
    * use the API Properties > Details URL Fragment screen
    * again, just add a Z
-*Import the 2 json projects
+* Import the 2 json projects
    * as for the initial LAC install, you must activate and restart the Connections
+
 The Learning Center doc, of course, will be out of date. The zip contains an updated image
 
 ![](https://drive.google.com/file/d/1js2nRRpgp0fQcn-TvCvIXC0u-EmU_Bsj/view?usp=sharing)
