@@ -18,4 +18,4 @@ To install:
    * as for the initial LAC install, you must activate and restart the Connections
 The Learning Center doc, of course, will be out of date. The zip contains an updated image
 
-![](https://drive.google.com/open?id=1js2nRRpgp0fQcn-TvCvIXC0u-EmU_Bsj)
+![](https://drive.google.com/file/d/1js2nRRpgp0fQcn-TvCvIXC0u-EmU_Bsj/view?usp=sharing)
