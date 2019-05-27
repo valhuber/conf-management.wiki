@@ -19,11 +19,13 @@ To install this revision:
 * Add the conf-management project using git clone:
    * `cd /%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
    * `git clone https://github.com/valhuber/conf-management.git`
-* In the /%lac-install%/CALiveAPICreator folder:
-   * Rename ConfOffer ConfManagement folders (e.g., add a Z)
-   * Copy the ConfManagement from the OtherFiles...
+* Locate the **UserFiles** folder, within the cloned project:
+   * e.g, /%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis/CALiveAPICreator/jetty.repository/teamspaces/default/apis/conf-management/UserFiles
+* In the /%lac-install%/CALiveAPICreator folder, replace the Derby database directories:
+   * Rename the ConfOffer and ConfManagement folders (e.g., add a Z)
+   * Copy the ConfManagement from the UserFiles...
 * Restart LAC
-* Import the conf-offer project from OtherFiles...
+* Import the conf-offer project from OtherFiles
 
 The Learning Center doc, of course, will be out of date. The zip contains an updated image
 
