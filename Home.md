@@ -19,8 +19,8 @@ To install this revision:
 * Add the conf-management project using git clone:
    * `cd /%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
    * `git clone https://github.com/valhuber/conf-management.git`
-* Locate the **UserFiles** folder, within the cloned project:
-   * e.g, /%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis/CALiveAPICreator/jetty.repository/teamspaces/default/apis/conf-management/UserFiles
+* Locate the **UserFiles** folder, within the cloned project, e.g.:
+   * `/%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis/CALiveAPICreator/jetty.repository/teamspaces/default/apis/conf-management/UserFiles`
 * In the /%lac-install%/CALiveAPICreator folder, replace the Derby database directories:
    * Rename the ConfOffer and ConfManagement folders (e.g., add a Z)
    * Copy the ConfManagement from the UserFiles...
