@@ -3,7 +3,7 @@ This is a revised version of Conf-Offer and Conf-Management, pre-installed in LA
 1. Provides examples of advanced concepts such as timers, request events, etc.
 1. Illustrates an approach to integration, including services for scalable support to address high volumes of in-coming APIs or messages
 
-Conf-Offer and Conf-Management are described:
+Please briefly review the existing Conf-Offer and Conf-Management descriptions:
 * In the [docs](https://docops.ca.com/ca-live-api-creator/5-2/en/tutorials-and-samples/conference-offers-and-management-api-samples), and
 * Within the product on the **Learning Center > Example** page
 
