@@ -17,11 +17,11 @@ To install this revision:
    * e.g., just add a Z
 * Stop LAC
 * Add the conf-management project using git clone:
-   * `cd /%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
+   * `cd %lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
    * `git clone https://github.com/valhuber/conf-management.git`
 * Locate the **UserFiles** folder, within the cloned project, e.g.:
-   * `/%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis/CALiveAPICreator/jetty.repository/teamspaces/default/apis/conf-management/UserFiles`
-* In the /%lac-install%/CALiveAPICreator folder, replace the Derby database directories:
+   * `%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis/CALiveAPICreator/jetty.repository/teamspaces/default/apis/conf-management/UserFiles`
+* In the %lac-install%/CALiveAPICreator folder, replace the Derby database directories:
    * Rename the ConfOffer and ConfManagement folders (e.g., add a Z)
    * Copy the ConfManagement from the UserFiles...
 * Restart LAC
