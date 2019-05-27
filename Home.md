@@ -20,7 +20,7 @@ To install this revision:
    * `git clone https://github.com/valhuber/conf-management.git`
 * Locate the **UserFiles** folder, within the cloned project, e.g.:
    * `%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis/CALiveAPICreator/jetty.repository/teamspaces/default/apis/conf-management/UserFiles`
-   * ![](https://github.com/valhuber/conf-management/blob/master/UserFiles/images/UserFiles.png)
+![](https://github.com/valhuber/conf-management/blob/master/UserFiles/images/UserFiles.png)
 * In the %lac-install%/CALiveAPICreator folder, replace the Derby database directories:
    * Rename the ConfOffer and ConfManagement folders (e.g., add a Z)
    * Copy the ConfOffer and ConfManagement folders from UserFiles/databases
