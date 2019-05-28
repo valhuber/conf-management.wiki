@@ -30,3 +30,10 @@ To install this revision:
 The resultant %lac-install% folder should look like this:
 
 ![](https://github.com/valhuber/conf-management/blob/master/UserFiles/images/Installing%20conf-mgmt.png)
+
+
+## Explore
+
+To explore the concepts and how they are implemented:
+* See [these slides](https://docs.google.com/presentation/d/1AwM_BFHnOdphn1UqN1toWOUUnF0RhhSgVEK54nIUnrQ/edit#slide=id.g5aa7cebe53_0_395)
+* Execute the test functions
