@@ -37,5 +37,5 @@ The resultant %lac-install% folder should look like this:
 ## Explore
 
 To explore the concepts and how they are implemented:
-* See [these slides](https://docs.google.com/presentation/d/1AwM_BFHnOdphn1UqN1toWOUUnF0RhhSgVEK54nIUnrQ/edit#slide=id.g5aa7cebe53_0_395)
+* See [these slides](https://docs.google.com/presentation/d/1AwM_BFHnOdphn1UqN1toWOUUnF0RhhSgVEK54nIUnrQ/edit#slide=id.g5aa7cebe53_0_395), under [this folder](https://drive.google.com/drive/folders/1jrjJ0Kqe3uZ3YFP2ef2mWv4V6plcF4Ye)
 * Execute the test functions
