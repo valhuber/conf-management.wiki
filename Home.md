@@ -21,11 +21,13 @@ To install this revision:
 * Locate the **UserFiles** folder, within the cloned project, e.g.:
    * `%lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis/CALiveAPICreator/jetty.repository/teamspaces/default/apis/conf-management/UserFiles`
 ![](https://github.com/valhuber/conf-management/blob/master/UserFiles/images/UserFiles.png)
+   * Copy the 2 folders under the datatabases folder to your clip board
 * In the %lac-install%/CALiveAPICreator folder, replace the Derby database directories:
    * Rename the ConfOffer and ConfManagement folders (e.g., add a Z)
-   * Copy the ConfOffer and ConfManagement folders from UserFiles/databases
+   * Copy the ConfOffer and ConfManagement folders (paste from your clip board)
 * Restart LAC
-* Use LAC to Import UserFiles/Conference  Offers.json
+* Conference Management is now installed.  You also need Conference Offers:
+   * Use LAC to Import UserFiles/Conference  Offers.json
 
 The resultant %lac-install% folder should look like this:
 
