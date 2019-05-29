@@ -1,9 +1,9 @@
 ## About
-This is a revised version of Conf-Offer and Conf-Management, pre-installed in LAC.  This revision:
+This is a revised version of Conference Offer and Conference Management APIs, pre-installed in LAC.  This revision:
 1. Provides examples of advanced concepts such as timers, request events, etc.
 1. Illustrates an approach to integration, including services for scalable support to address high volumes of in-coming APIs or messages
 
-Please briefly review the existing Conf-Offer and Conf-Management descriptions:
+Please briefly review the existing Conference Offer and Conference Management API descriptions:
 * In the [docs](https://docops.ca.com/ca-live-api-creator/5-2/en/tutorials-and-samples/conference-offers-and-management-api-samples), and
 * Within the product on the **Learning Center > Example** page
 
@@ -12,10 +12,10 @@ This presumes you are running the [LAC 5.2 Single-User Demonstration Package](ht
 
 To install this revision:
 
-* Use LAC to rename the existing Conference Offers / Conference Management APIs
-   * use the API Properties > Details URL Fragment screen (e.g., just add a Z)
+* In LAC, rename the existing Conference Offers and Conference Management APIs
+   * In the API Properties > Details tab, change the URL Fragment (e.g., just add a Z)
 * Stop LAC
-* Obtain the conf-management project using git clone:
+* Obtain the revised Conference Management project using git clone:
    * `cd %lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
    * `git clone https://github.com/valhuber/conf-management.git`
 * Locate the **UserFiles** folder, within the cloned project, e.g.:
