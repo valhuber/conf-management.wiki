@@ -8,7 +8,7 @@ Please briefly review the existing Conference Offer and Conference Management AP
 * Within the product on the **Learning Center > Example** page
 
 ## Install
-This presumes you are running the [LAC 5.2 Single-User Demonstration Package](https://docops.ca.com/ca-live-api-creator/5-2/en/installing-and-upgrading/install-the-single-user-demonstration-package).
+This presumes you are running the LAC 5.2 Single-User Demonstration Package.
 
 Install the revised versions of Conference Offer and Conference Management API using the following steps:
 
