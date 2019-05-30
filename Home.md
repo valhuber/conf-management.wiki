@@ -13,7 +13,7 @@ This presumes you are running the [LAC 5.2 Single-User Demonstration Package](ht
 To install this revision:
 
 * In LAC, rename the existing Conference Offers and Conference Management APIs
-   * In the API Properties > Details tab, change the URL Fragment (e.g., just add a Z)
+   * In the API Properties > Details tab, change the URL Fragment and the API name (e.g., just add a Z)
 * Stop LAC from the console
 * Obtain the revised Conference Management project using git clone:
    * `cd %lac-install%/CALiveAPICreator/jetty.repository/teamspaces/default/apis`
