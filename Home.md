@@ -41,6 +41,7 @@ To explore the concepts and how they are implemented:
 * See the [LAC - Integration slides](https://docs.google.com/presentation/d/1AwM_BFHnOdphn1UqN1toWOUUnF0RhhSgVEK54nIUnrQ/edit#slide=id.g5aa7cebe53_0_395), under [this folder](https://drive.google.com/drive/folders/1jrjJ0Kqe3uZ3YFP2ef2mWv4V6plcF4Ye)
 * Execute the test functions (see diagram, below)
    1. Click the Conference Management - Revised API.
+   2. Go to Listeners > select ConfManagementStartup listener. Click Restart to restart this listener. 
    2. Select REST Lab from the left menu. 
    3. From the upper left, select Function as the endpoint and the testAll function. Click GET.
    4. Wait a moment (this is to allow timers to run)
