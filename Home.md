@@ -10,7 +10,7 @@ Please briefly review the existing Conference Offer and Conference Management AP
 ## Install
 This presumes you are running the [LAC 5.2 Single-User Demonstration Package](https://docops.ca.com/ca-live-api-creator/5-2/en/installing-and-upgrading/install-the-single-user-demonstration-package).
 
-To install this revision:
+Install the revised versions of Conference Offer and Conference Management API using the following steps:
 
 * In LAC, rename the existing Conference Offers and Conference Management APIs
    * In the API Properties > Details tab, change the URL Fragment and the API name (e.g., just add a Z)
